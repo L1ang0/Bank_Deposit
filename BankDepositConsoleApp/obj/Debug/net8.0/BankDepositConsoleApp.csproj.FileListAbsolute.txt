@@ -1,0 +1,15 @@
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.AssemblyInfoInputs.cache
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.AssemblyInfo.cs
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.csproj.CoreCompileInputs.cache
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\Data\Deposits.xml
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\BankDepositConsoleApp.exe
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\BankDepositConsoleApp.deps.json
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\BankDepositConsoleApp.runtimeconfig.json
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\BankDepositConsoleApp.dll
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\bin\Debug\net8.0\BankDepositConsoleApp.pdb
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.dll
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\refint\BankDepositConsoleApp.dll
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.pdb
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\BankDepositConsoleApp.genruntimeconfig.cache
+D:\Учеба\Sem 7\РИС\C#_code\lab8\BankDepositConsoleApp\BankDepositConsoleApp\obj\Debug\net8.0\ref\BankDepositConsoleApp.dll

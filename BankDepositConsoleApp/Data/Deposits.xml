@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Deposits>
+	<Deposit Id="1">
+		<Title>Накопительный 6 мес</Title>
+		<Initial>10000</Initial>
+		<AnnualRate>8.5</AnnualRate>
+		<Opened>2024-01-01</Opened>
+	</Deposit>
+	<Deposit Id="2">
+		<Title>Срочный 1 год</Title>
+		<Initial>5000</Initial>
+		<AnnualRate>10</AnnualRate>
+		<Opened>2024-03-15</Opened>
+	</Deposit>
+	<Deposit Id="3">
+		<Title>Универсальный 3 мес</Title>
+		<Initial>20000</Initial>
+		<AnnualRate>7</AnnualRate>
+		<Opened>2024-06-01</Opened>
+	</Deposit>
+	<Deposit Id="4">
+		<Title>Онлайн-пополняемый</Title>
+		<Initial>1500</Initial>
+		<AnnualRate>6.5</AnnualRate>
+		<Opened>2024-09-01</Opened>
+	</Deposit>
+	<Deposit Id="5">
+		<Title>VIP 2 года</Title>
+		<Initial>100000</Initial>
+		<AnnualRate>12</AnnualRate>
+		<Opened>2023-11-01</Opened>
+	</Deposit>
+</Deposits>

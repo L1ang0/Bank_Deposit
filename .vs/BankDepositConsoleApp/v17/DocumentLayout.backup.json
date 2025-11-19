@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\models\\baseaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\models\\baseaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\services\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\data\\deposits.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\data\\deposits.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\models\\depositaccount.part1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\models\\depositaccount.part1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\extensions\\transactionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\extensions\\transactionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\sem 7\\\u0440\u0438\u0441\\c#_code\\lab8\\bankdepositconsoleapp\\bankdepositconsoleapp\\models\\depositaccount.part2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69A05A20-FDA1-4DAD-9E63-2EA073EF46C6}|BankDepositConsoleApp\\BankDepositConsoleApp.csproj|solutionrelative:bankdepositconsoleapp\\models\\depositaccount.part2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepositAccount.Part1.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\DepositAccount.Part1.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Models\\DepositAccount.Part1.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\DepositAccount.Part1.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Models\\DepositAccount.Part1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:34:40.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Models\\Transaction.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\Transaction.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:34:28.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankService.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Services\\BankService.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Services\\BankService.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Services\\BankService.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Services\\BankService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAiwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:35:36.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Deposits.xml",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Data\\Deposits.xml",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Data\\Deposits.xml",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Data\\Deposits.xml",
+              "RelativeToolTip": "BankDepositConsoleApp\\Data\\Deposits.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-09-28T08:36:05.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Program.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Program.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Program.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAADwv+YAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:32:35.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseAccount.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\BaseAccount.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Models\\BaseAccount.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\BaseAccount.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Models\\BaseAccount.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:34:10.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransactionExtensions.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Extensions\\TransactionExtensions.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Extensions\\TransactionExtensions.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Extensions\\TransactionExtensions.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Extensions\\TransactionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:21:26.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepositAccount.Part2.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\DepositAccount.Part2.cs",
+              "RelativeDocumentMoniker": "BankDepositConsoleApp\\Models\\DepositAccount.Part2.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\Sem 7\\\u0420\u0418\u0421\\C#_code\\lab8\\BankDepositConsoleApp\\BankDepositConsoleApp\\Models\\DepositAccount.Part2.cs",
+              "RelativeToolTip": "BankDepositConsoleApp\\Models\\DepositAccount.Part2.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:34:59.327Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
